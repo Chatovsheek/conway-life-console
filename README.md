@@ -90,7 +90,7 @@ cl /EHsc /std:c++17 /utf-8 /O2 life4.cpp
 **MinGW-w64 (g++):**
 
 ```bat
-g++ -std=c++17 -O2 life.cpp -o life4.exe
+g++ -std=c++17 -O2 life4.cpp -o life4.exe
 ```
 
 Запускайте `life4.exe` в обычной консоли или Windows Terminal. Если вместо русских букв видны «кракозябры»,
